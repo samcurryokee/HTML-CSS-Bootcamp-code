@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- 
+Day 4: Layout & Positioning
+We learn about Flexbox layout to create a two-column page.
+-->
+<html>
+
+<head>
+  <title>Layout Example</title>
+  <style>
+    /* Main container uses Flexbox */
+    .container {
+      display: flex;
+    }
+
+    /* Sidebar section */
+    .sidebar {
+      width: 30%;
+      background: #ddd;
+      padding: 20px;
+    }
+
+    /* Main content section */
+    .content {
+      width: 70%;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <!-- Sidebar Section -->
+    <div class="sidebar">
+      <h2>Menu</h2>
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <!-- Main Content Section -->
+    <div class="content">
+      <h1>Main Content Area</h1>
+      <p>This is the content section using Flexbox layout.</p>
+    </div>
+  </div>
+
+</body>
+
+</html>
+
+<!-- 
+Exercises:
+1. Change the sidebar background to dark gray with white text.
+2. Add a border between sidebar and content.
+3. Make the layout stack vertically on smaller screens.
+-->

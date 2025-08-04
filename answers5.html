@@ -1,0 +1,71 @@
+<!-- Example Answers -->
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Responsive Profile</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+
+    .profile,
+    .info {
+      flex: 1;
+      min-width: 300px;
+      padding: 20px;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 50%;
+    }
+
+    /* Skills list styling */
+    ul {
+      padding-left: 20px;
+    }
+
+    /* Background color changes on small screens */
+    @media (max-width: 600px) {
+      .container {
+        flex-direction: column;
+        background-color: #fce4ec;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="profile">
+      <!-- Changed image -->
+      <img src="https://picsum.photos/200/200" alt="Profile Picture">
+    </div>
+
+    <div class="info">
+      <h1>John Doe</h1>
+      <p>Web Developer passionate about creating amazing websites.</p>
+
+      <!-- Added skills section -->
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>Responsive Design</li>
+      </ul>
+    </div>
+  </div>
+
+</body>
+
+</html>

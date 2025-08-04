@@ -1,0 +1,56 @@
+<!-- Example Answers -->
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Layout Example</title>
+  <style>
+    .container {
+      display: flex;
+    }
+
+    /* Sidebar updated with dark background and white text */
+    .sidebar {
+      width: 30%;
+      background: #333;
+      color: white;
+      padding: 20px;
+      border-right: 2px solid #ccc;
+      /* Added border */
+    }
+
+    .content {
+      width: 70%;
+      padding: 20px;
+    }
+
+    /* Stack vertically on small screens */
+    @media (max-width: 600px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="sidebar">
+      <h2>Menu</h2>
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <div class="content">
+      <h1>Main Content Area</h1>
+      <p>This is the content section using Flexbox layout.</p>
+    </div>
+  </div>
+
+</body>
+
+</html>
